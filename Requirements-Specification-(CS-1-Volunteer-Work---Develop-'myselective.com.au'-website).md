@@ -1,4 +1,4 @@
-# Requirements Specification (CS-1 Volunteer Work - Develop 'myselective.com.au' website)
+# CS-1 Requirements Specification
 
 ## ID: 
 CS-1
